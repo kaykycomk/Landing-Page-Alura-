@@ -82,5 +82,5 @@ Este projeto é uma **implementação estática**, desenvolvida como parte de um
 
 ## 👨‍💻 Autor
 
-**Kayky Santos**
+**Kayky Rodrigues**
 Estudante de desenvolvimento front-end
